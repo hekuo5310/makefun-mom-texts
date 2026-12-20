@@ -8,6 +8,10 @@ const entry =
   'HELLO SWEETIE THIS IS MOM. WHY IS THE PHONE SHOUTING. ' +
   'CALL ME. ALSO HOW DO I STOP SHOUTING';
 
+// Draft notes: the greeting establishes who is texting before the
+// caps become the joke, because a new texter would announce herself
+// first. Asking why the phone is shouting, then how to stop, keeps
+// both the confusion and the request in her own voice.
 // Brief cap: at most 120 characters.
 const cap = 120;
 if ([...entry].length > cap) {
