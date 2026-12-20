@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Revised: all caps throughout, under the 120-character cap.
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = 'HELLO SWEETIE THIS IS MOM. WHY IS THE PHONE SHOUTING. CALL ME. ALSO HOW DO I STOP SHOUTING';
